@@ -41,11 +41,11 @@
 								lib.fixedPoints.fix (self: {
 									description = "Fish: Lock command-line buffers";
 									longDescription = ''
-										Fish plugin that locks the command-line buffer and reinserts it after each command execution.
+                                        Fish plugin that locks the command-line buffer and reinserts it after each command execution.
 
-										The lock is broken when the initial command-line buffer is changed.
-										By default it is bound to `ctrl-n`, but can be changed with `bind <keybind> _lock-buffer`.
-									'';
+                                        The lock is broken when the initial command-line buffer is changed.
+                                        By default it is bound to `ctrl-n`, but can be changed with `bind <keybind> _lock-buffer`.
+                                    '';
 									branch = "main";
 									homepage = "https://github.com/Drazape/fish-lock-buffer";
 									changelog = self.homepage + "/releases";
