@@ -26,8 +26,10 @@
 			systems = ["x86_64-linux" "aarch64-linux" "aarch64-darwin" "x86_64-darwin"];
 			imports = [
 				inputs.treefmt-nix.flakeModule
+				flake-parts.flakeModules.easyOverlay
 			];
 			perSystem = {
+				config,
 				self',
 				inputs',
 				pkgs,
@@ -50,6 +52,7 @@
 						]
 						(_formatter: {enable = true;});
 				};
+				overlayAttrs.fish-lock-buffer = config.packages.default;
 				packages = let
 					pkgName = "fish-lock-buffer";
 				in {
